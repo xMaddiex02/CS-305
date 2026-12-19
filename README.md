@@ -1,4 +1,4 @@
-# CS-305 README - Artemis Financial Practices for Secure Software Report**
+# CS-305 README - Artemis Financial Practices for Secure Software Report
 
 **Reflection**
 
